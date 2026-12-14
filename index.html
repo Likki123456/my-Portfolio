@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Likhitha Yele's portfolio — aspiring Data Analyst and Business Analyst.">
+  <title>Likhitha Yele | Portfolio</title>
+  <style>
+    :root {
+      --navy: #142b4a;
+      --blue: #315b89;
+      --ink: #1d2939;
+      --muted: #667085;
+      --paper: #f6f8fb;
+      --white: #ffffff;
+      --line: #e4eaf1;
+      --accent: #dce9f7;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      color: var(--ink); background: var(--paper); line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      background: var(--white); border-bottom: 1px solid var(--line);
+      position: sticky; top: 0; z-index: 10;
+    }
+    nav { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { color: var(--navy); font-weight: 800; letter-spacing: -.4px; text-decoration: none; }
+    .navlinks { display: flex; gap: 22px; flex-wrap: wrap; }
+    .navlinks a { text-decoration: none; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--blue); }
+    .hero { padding: 86px 0 76px; background: linear-gradient(135deg, #edf3fa, #fff 72%); }
+    .eyebrow { color: var(--blue); font-size: .82rem; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
+    h1 { color: var(--navy); font-size: clamp(2.5rem, 7vw, 4.5rem); line-height: 1.08; letter-spacing: -2px; margin: 12px 0 18px; }
+    .hero p { max-width: 680px; color: #536174; font-size: 1.12rem; margin: 0 0 28px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 9px; text-decoration: none; font-weight: 700; border: 1px solid var(--navy); }
+    .primary { background: var(--navy); color: white; }
+    .secondary { color: var(--navy); background: white; }
+    section { padding: 64px 0; }
+    section h2 { color: var(--navy); font-size: 1.8rem; margin: 0 0 10px; letter-spacing: -.5px; }
+    .intro { color: var(--muted); max-width: 700px; margin: 0 0 28px; }
+    .cardgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .card { background: white; border: 1px solid var(--line); border-radius: 15px; padding: 23px; box-shadow: 0 5px 18px rgba(20,43,74,.035); }
+    .card h3 { color: var(--navy); margin: 0 0 8px; font-size: 1.12rem; }
+    .card p { color: var(--muted); margin: 0 0 14px; }
+    .tagrow { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+    .tag { background: var(--accent); color: #24466c; border-radius: 20px; padding: 4px 10px; font-size: .8rem; font-weight: 650; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill { background: white; border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; color: var(--navy); font-weight: 650; }
+    .timeline { border-left: 2px solid #cbd9e8; padding-left: 20px; }
+    .timeline .card { margin-bottom: 14px; }
+    .contact { background: var(--navy); color: white; }
+    .contact h2 { color: white; }
+    .contact .intro { color: #d7e1ed; }
+    .contact a { color: white; }
+    footer { padding: 22px 0; color: var(--muted); font-size: .9rem; text-align: center; }
+    .note { background: #fff8e8; border: 1px solid #f2dfb3; color: #72531b; padding: 12px 15px; border-radius: 10px; font-size: .9rem; margin-top: 20px; }
+    @media (max-width: 680px) {
+      .navlinks { gap: 12px; font-size: .85rem; }
+      .cardgrid { grid-template-columns: 1fr; }
+      .hero { padding: 65px 0 58px; }
+      nav { align-items: flex-start; flex-direction: column; padding: 14px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#home">Likhitha Yele</a>
+      <div class="navlinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#education">Education</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">Information Technology Student · Class of 2027</div>
+        <h1>Hi, I'm Likhitha.</h1>
+        <p>I'm an aspiring Data Analyst interested in working with data, building clear reports and dashboards, and turning information into useful insights.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my projects</a>
+          <a class="btn secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About me</h2>
+        <p class="intro">I'm pursuing a B.Tech in Information Technology and building my skills in data analysis and visualisation. I enjoy organising information, exploring datasets and presenting findings in a simple, understandable way. I'm currently developing practical projects and learning tools used in analytics roles.</p>
+      </div>
+    </section>
+
+    <section id="skills" style="background:#eef3f8">
+      <div class="wrap">
+        <h2>Skills</h2>
+        <p class="intro">Tools and areas I'm learning and practising. I'll update this section as my experience grows.</p>
+        <div class="skills">
+          <span class="skill">Microsoft Excel</span><span class="skill">SQL</span>
+          <span class="skill">Python</span><span class="skill">Data Analysis</span>
+          <span class="skill">Data Visualisation</span><span class="skill">HTML</span><span class="skill">CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <p class="intro">A selection of academic and practice projects. Add screenshots, GitHub repository links and a short explanation of your contribution as each project is ready to share.</p>
+        <div class="cardgrid">
+          <article class="card">
+            <h3>Netflix Data Dashboard</h3>
+            <p>A dashboard exploring a Netflix titles dataset, including content categories and rating distribution. Add your dashboard screenshot and the actual tools and steps you used.</p>
+            <div class="tagrow"><span class="tag">Excel</span><span class="tag">Data Visualisation</span><span class="tag">Dashboard</span></div>
+          </article>
+          <article class="card">
+            <h3>Smart Phishing and Fake Website Detection</h3>
+            <p>A project focused on identifying potentially fraudulent websites. Add a brief explanation of the model, data, features and your own contribution before publishing.</p>
+            <div class="tagrow"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Streamlit</span></div>
+          </article>
+          <article class="card">
+            <h3>Voice Weather Forecasting Website</h3>
+            <p>A web project concept for checking weather information through a voice-friendly interface. Add this project only when the working version and details are ready to show.</p>
+            <div class="tagrow"><span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
+          </article>
+          <article class="card">
+            <h3>More projects coming soon</h3>
+            <p>I'll add SQL analysis, data-cleaning and reporting projects as I complete them.</p>
+            <div class="tagrow"><span class="tag">SQL</span><span class="tag">Analytics</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" style="background:#eef3f8">
+      <div class="wrap">
+        <h2>Education</h2>
+        <div class="timeline">
+          <div class="card">
+            <h3>Bachelor of Technology — Information Technology</h3>
+            <p>Rishi MS Institute of Engineering and Technology for Women · 2023–2027</p>
+            <p>Current CGPA: 7.52 (through 3-2 semester)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <div class="wrap">
+        <h2>Certifications & learning</h2>
+        <p class="intro">Add the certificate title, issuing organisation, completion date and certificate link for each credential you have completed. Include only verified certificates and completed internships here.</p>
+        <div class="cardgrid">
+          <div class="card"><h3>Data Visualisation</h3><p>Tata Forage virtual experience — add certificate link.</p></div>
+          <div class="card"><h3>ServiceNow Virtual Internship</h3><p>SmartBridge — add completion certificate or project link.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <h2>Let's connect</h2>
+        <p class="intro">I'm open to learning opportunities, internships and entry-level opportunities in data and business analytics.</p>
+        <p>Email: <a href="mailto:ADD-YOUR-EMAIL">Add your email address</a></p>
+        <p>LinkedIn: <a href="ADD-LINKEDIN-URL">Add your LinkedIn profile</a></p>
+        <p>GitHub: <a href="ADD-GITHUB-URL">Add your GitHub profile</a></p>
+        <div class="note">Before publishing: replace the email and profile link placeholders, verify every project description, and add links only to work you are ready to show.</div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© 2026 Likhitha Yele · Portfolio</div></footer>
+</body>
+</html>
